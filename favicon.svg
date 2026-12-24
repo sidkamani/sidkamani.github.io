@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#06070b"/>
+  <path d="M9 50H22C29 50 27 36 34 36H40C47 36 45 22 52 22H56" fill="none" stroke="#f5c56b" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <circle cx="56" cy="22" r="3.4" fill="#fff0cc"/>
+  <text x="9" y="31" font-family="ui-sans-serif,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="-1.4" fill="#f3f1ea">SK</text>
+</svg>
